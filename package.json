@@ -1,0 +1,16 @@
+{
+  "name": "mangal-consultancy-services",
+  "version": "1.0.0",
+  "private": true,
+  "workspaces": [
+    "frontend-next",
+    "backend"
+  ],
+  "scripts": {
+    "dev": "npm run dev --workspace=mcs-frontend-next",
+    "build": "npm run build --workspace=mcs-frontend-next",
+    "start": "npm run start --workspace=mcs-frontend-next",
+    "lint": "npm run lint --workspace=mcs-frontend-next",
+    "typecheck": "npm run typecheck --workspace=mcs-frontend-next"
+  }
+}

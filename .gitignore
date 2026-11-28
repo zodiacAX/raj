@@ -1,0 +1,26 @@
+# Dependencies & build outputs
+node_modules/
+dist/
+.next/
+out/
+
+# Environment & secret files
+.env
+.env.*
+backend/.env
+backend/.env.*
+!.env.example
+!backend/.env.example
+*.pem
+*.key
+
+# Local runtime data & logs
+backend/data/
+*.log
+
+# Legacy unseparated snapshot (contains original inline Supabase key)
+mcs_resilience_dark_animation_fix/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
